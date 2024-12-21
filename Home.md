@@ -349,6 +349,3 @@ Cross-Chain Identity Proof:
 
 
 By combining ZKPs with IBC or XCMP, you can create a privacy-preserving, interoperable blockchain ecosystem, opening up use cases in DeFi, identity management, and beyond.
-
-Links:
-- https://medium.com/@swastika0015/merkle-proofs-explained-208a72971a50
